@@ -1,0 +1,2 @@
+# cards
+for discord bot
